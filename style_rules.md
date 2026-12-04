@@ -1,0 +1,7 @@
+- Use short sentences and plain words.
+- Use active voice and second person.
+- Use present tense.
+- Use contractions.
+- Use sentence case for headings.
+- Define acronyms on first use.
+- Put one action in each numbered step.
